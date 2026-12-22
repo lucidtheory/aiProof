@@ -16,7 +16,7 @@ keyboard-only input on 2026-12-22. The transcript of that run is
 ```bash
 # 1. in the agentWorkflow checkout
 mkdir -p kbtest && cp /path/to/this/harness/index.html /path/to/this/harness/main.tsx kbtest/
-npm install   # if not already done — vite comes with the repo's devDependencies
+npm install   # if not already done — vite is available transitively via the repo's vitest dependency
 npx vite kbtest --port 5199 --strictPort &
 # 2. run the driver
 node kbtest.mjs   # writes transcript.json; compare against ../keyboard_test_transcript.json

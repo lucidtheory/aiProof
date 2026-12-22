@@ -6,6 +6,18 @@ build pipeline is itself a processing chain whose provenance this pack evidences
 
 ## Runtime flow
 
+```
+USER INPUT (click / keypress — collection id, collection name on screen)
+  -> [1] BROWSER: React dialog render        data: collection name (user content metadata)
+  -> [2] CONFIRM HANDLER -> delete API call  data: collection id + auth token
+  -> [3] APPLICATION SERVER                  data: collection row + photo assignments
+         permanent deletion — the point of the feature
+  -> [4] RESPONSE -> dialog state            data: success/failure status only
+  -> [5] TELEMETRY (designed, not deployed)  data: event type + outcome, NO user content
+```
+
+## Runtime flow — hop detail
+
 | Hop | What data | Category | Retention | Who can read |
 |-----|-----------|----------|-----------|--------------|
 | 1. Browser render | Collection name, dialog copy | User-generated content metadata (non-sensitive) | Session only, no persistence | The user themselves |
@@ -20,6 +32,15 @@ only). The telemetry design deliberately excludes user content — event types a
 outcomes only — which is a minimisation decision recorded here.
 
 ## Build-time flow (AI pipeline)
+
+```
+SOURCE MATERIAL (spec, pattern doc, design-system code — no personal data)
+  -> [1] IMPLEMENTER AGENT (Devin / SWE-2.1)        context: task brief + repo files
+  -> [2] CRITIC + SELF-REVIEW (Anthropic API,        context: component source,
+         claude-haiku-4-5)                                   rendered markup, contract
+  -> [3] OUTPUTS -> repository (git, permanent)      code, tests, evidence docs
+  -> [4] HUMAN GATES (Esdras)                        plan approval, escalations, merge
+```
 
 | Hop | What data | Category | Retention | Who can read |
 |-----|-----------|----------|-----------|--------------|

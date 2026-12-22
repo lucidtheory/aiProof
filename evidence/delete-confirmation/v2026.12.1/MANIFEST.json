@@ -1,7 +1,7 @@
 {
   "pack": "delete-confirmation/v2026.12.1",
-  "generated_at": "2026-12-22T08:40:00-06:00",
-  "artefact_count": 24,
+  "generated_at": "2026-12-22T09:00:00-06:00",
+  "artefact_count": 31,
   "files": [
     {
       "file": "00_summary.md",
@@ -25,18 +25,18 @@
     },
     {
       "file": "04_data_flow.md",
-      "sha256": "3099d36309e1823e30d4268edc23b9ba5aac130791183feb25bcd48eefd8d368",
-      "bytes": 3845
+      "sha256": "135242c1c86914a25d5e2fc15944a7a0333703cb5b03da374c175e930cd6a717",
+      "bytes": 4946
     },
     {
       "file": "05_grounding.md",
-      "sha256": "54c8766bea7300f85a8ad6dbbb95ea77c79c1a2193e439a199643f7557bf89cf",
-      "bytes": 4884
+      "sha256": "c11d8397b302bbf50483700ea906d294bf57c54765a0d19183d2b5894f13d46c",
+      "bytes": 5066
     },
     {
       "file": "06_build_record.csv",
-      "sha256": "439e90dcf6a437d22a4946e41517dc92c79b8c9a70e480770bd4f95a2ef3068c",
-      "bytes": 2006
+      "sha256": "eda7e521d147dc5104a321a8cd7647e3ef1a69e1353031471053723813751347",
+      "bytes": 2022
     },
     {
       "file": "06_controlled_vocabulary.md",
@@ -45,8 +45,8 @@
     },
     {
       "file": "07_verification/accessibility.html",
-      "sha256": "857eb5761d87a1e679a5baa5d2a7c1de5d5a754fcd2341260e05fc4598fbcec4",
-      "bytes": 5418
+      "sha256": "9a58df363268b2a4a5dee27400aec181c8a003c4cd069aed26e9aa7913aed897",
+      "bytes": 5404
     },
     {
       "file": "07_verification/axe_scan.json",
@@ -55,13 +55,13 @@
     },
     {
       "file": "07_verification/evaluation_report.md",
-      "sha256": "bae70f8500b031ebe982d574fb6d7ad42ed58c05b1e4d97fadf35ba51fd5eb7b",
-      "bytes": 4457
+      "sha256": "1b757f014b0ebec88c0d4e13ac522c508792ad8a1192e9ce3c4874b5065d37d8",
+      "bytes": 4452
     },
     {
       "file": "07_verification/harness/README.md",
-      "sha256": "d1a7046b5166b61d845b50a5c0fab1d790b445777fbb23b10ea03e8c4b66b198",
-      "bytes": 1592
+      "sha256": "85ddfbcc27d82c59366b6ce9ff2237159707223ea4e1dda0cab9c523c33079f7",
+      "bytes": 1613
     },
     {
       "file": "07_verification/harness/index.html",
@@ -110,8 +110,43 @@
     },
     {
       "file": "10_open_items.md",
-      "sha256": "4d116c5c24abd2abf44b29c841d6285f996af6fdac07b3de94033726a0b08c2f",
-      "bytes": 4542
+      "sha256": "ec16cc5c28f8032e3ebe50468265ef92dfada3c0523e7fb528420c9bfac2488f",
+      "bytes": 4602
+    },
+    {
+      "file": "build_evidence/README.md",
+      "sha256": "c9f1db2f97c939ed869b17f54b67a7b359f1caef83b5e7235d501cc6274729f1",
+      "bytes": 1019
+    },
+    {
+      "file": "build_evidence/context_brief.md",
+      "sha256": "def8b085f7a0637c52be1f5106a62a7c56709789e850917a82722dd3a203a932",
+      "bytes": 1695
+    },
+    {
+      "file": "build_evidence/contract.md",
+      "sha256": "e37ba2d52e067ce0058b016f030532d191efedf92d11e9cb8d1cabb23f6dc735",
+      "bytes": 2539
+    },
+    {
+      "file": "build_evidence/escalations.md",
+      "sha256": "aa2c4ac41da406d1f5ac23e73cd130fffa2bbe6264f1369293498bff3821e15f",
+      "bytes": 1114
+    },
+    {
+      "file": "build_evidence/plan.md",
+      "sha256": "3ee93af6b2f18a2e93f9f20fb2c442495a61943a7206c168763866d15fc195bb",
+      "bytes": 3266
+    },
+    {
+      "file": "build_evidence/reuse_table.md",
+      "sha256": "044a2bcb4ccde3ffae31e4bdb472aed5bfad03b769aa9753378668e5905950cf",
+      "bytes": 2144
+    },
+    {
+      "file": "build_evidence/test_plan.md",
+      "sha256": "b5e179a59a805bb9c3d74525ff95f7f3971827b0d5f903916ba49a29cb1dbe05",
+      "bytes": 2112
     },
     {
       "file": "incidents/readiness_note.md",

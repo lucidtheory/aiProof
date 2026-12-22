@@ -34,9 +34,9 @@ no Escape, no scrim click, no control interaction."*
 {
   "doc_id": "SPEC-DELETE-CONFIRM",
   "version": "1.2",
-  "locator": "docs/spec-delete-confirm.md, requirement R4 (lines 16-18)",
+  "locator": "docs/spec-delete-confirm.md, requirement R4 (lines 14-16)",
   "retrieved_at": "2026-12-21T20:52:00-06:00",
-  "chunk_sha256": "685b443883b7648a32ae627a22c0b20f57afe20ac0ca09da1e1b5fc66c23871a",
+  "chunk_sha256": "c5a0eb92f29641bea5e753bf862f64e8b1c6ee0ee4f6285508349ce2f80ccbed",
   "authority": "approved",
   "tier": 1,
   "source_repo": "github.com/lucidtheory/agentWorkflow",
@@ -46,8 +46,10 @@ no Escape, no scrim click, no control interaction."*
 ```
 
 Verification instructions for a reviewer: check out the source repository at commit
-`14ae3eb`, extract the R4 requirement lines exactly as shown in `verbatim_chunk`,
-compute `sha256` of that text — the digest above must match. If the spec is later
+`14ae3eb`, take lines 14-16 of `docs/spec-delete-confirm.md` exactly as written
+(three lines, UTF-8, no trailing newline — identical to `verbatim_chunk` above),
+compute `sha256` of that text — the digest above must match. Alternatively, hash the
+`verbatim_chunk` string embedded here directly; the same digest must result. If the spec is later
 edited, the digest stops matching, which is precisely what the digest exists to
 detect. The full-document digest at time of use was
 `8539626feb2d54004851165cb0a8350e58097796b36644f3a89179d1093a3ea4`.

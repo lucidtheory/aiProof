@@ -42,7 +42,7 @@ be less credible, not more.
   telemetry exists, which is the correct order.
 - **Plan:** instrument telemetry events at deployment; review thresholds after
   two weeks of real traffic; run one game day on the readiness scenario within
-  a month of launch. Owner: Esdras. Date: deployment + 30 days.
+  a month of launch. Owner: Esdras. Date: deployment + 30 days, or 2026-03-31 if undeployed by then, whichever comes first.
 
 ## OI-04 — Degraded fallback not built
 

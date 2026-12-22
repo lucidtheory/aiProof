@@ -57,6 +57,9 @@ evidence/delete-confirmation/v2026.12.1/
   traceability_matrix.csv  requirement → hazard → control → implementation → verification
   07_verification/         machine-readable test results, axe scan, mutation report,
                            keyboard transcript, evaluation report, reproducible harness
+  build_evidence/          verbatim copies of the workflow artefacts (contract, plan,
+                           escalations, reuse table, brief, test plan) so every
+                           reference in the build record resolves inside this pack
   08_approvals.md          attestation statements + escalation record
   09_operations/           monitoring spec, fallback, blast radius, dashboard
   incidents/               readiness note for the most plausible failure
