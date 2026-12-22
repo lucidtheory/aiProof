@@ -48,5 +48,5 @@ occurred for real and are part of the evaluation evidence:
 - Automated tests: 12/12 pass, 0 failures (`unit_integration.xml`, machine-readable)
 - Accessibility scan: 0 violations across idle/confirming/error states, 18 rules evaluated per state; `color-contrast` honestly reported `incomplete` in jsdom (`axe_scan.json`)
 - Mutation detection: 5 of 7 defects caught directly, 2 survived with diagnosed redundancy, combined defect caught — effective detection at the user-reachable boundary: 7 of 7
-- Live keyboard verification: 11/11 observations match expected behaviour in real Chromium
+- Live keyboard verification: all 9 interaction rows pass in real Chromium (accessibility.html section 2; raw transcript has 17 timestamped observations)
 - Human review gates passed: plan approval, escalations E1/E2, merge — all recorded

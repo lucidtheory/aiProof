@@ -20,7 +20,9 @@ controls. In a multi-person team these must be two different people.
 > ruled on escalation E2, accepting the busy-state status text as sufficient
 > feedback that Escape is inert. I can explain why both the Modal selector change
 > and the aria-disabled change were necessary, and why neither alone sufficed.
+> I confirm the plan was fit to implement against.
 > Outstanding items: none for the plan gate.
+> Signed: Esdras, product owner, 2026-12-21T21:05-06:00.
 
 ## Attestation 2 — merge review
 
@@ -35,7 +37,10 @@ controls. In a multi-person team these must be two different people.
 > 400 budget with the breach declared rather than hidden — matches the session
 > records. I can explain the double-layer dismissal protection well enough to say
 > why mutations M3 and M6 survive individually while M7 is caught.
+> I confirm the change is fit for release as a Class B feature, subject to the
+> open items being discharged before production deployment.
 > Outstanding items: the open items file lists five; none block this classification.
+> Signed: Esdras, engineering reviewer, 2026-12-21T23:36-06:00.
 
 ## Escalation record
 

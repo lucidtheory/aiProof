@@ -1,7 +1,7 @@
 {
   "pack": "delete-confirmation/v2026.12.1",
-  "generated_at": "2026-12-22T08:20:00-06:00",
-  "artefact_count": 22,
+  "generated_at": "2026-12-22T08:40:00-06:00",
+  "artefact_count": 24,
   "files": [
     {
       "file": "00_summary.md",
@@ -39,6 +39,11 @@
       "bytes": 2006
     },
     {
+      "file": "06_controlled_vocabulary.md",
+      "sha256": "f7d96b4e7d7b3f7f7b2ccad4cdb958da6b891c492bddb547099307a26f32da1f",
+      "bytes": 1627
+    },
+    {
       "file": "07_verification/accessibility.html",
       "sha256": "857eb5761d87a1e679a5baa5d2a7c1de5d5a754fcd2341260e05fc4598fbcec4",
       "bytes": 5418
@@ -50,8 +55,13 @@
     },
     {
       "file": "07_verification/evaluation_report.md",
-      "sha256": "1b08e52fc15d0b6bf2afc4cffbb2b5bf519f94f18529efcb2c7ea5d3a0d8304a",
-      "bytes": 4394
+      "sha256": "bae70f8500b031ebe982d574fb6d7ad42ed58c05b1e4d97fadf35ba51fd5eb7b",
+      "bytes": 4457
+    },
+    {
+      "file": "07_verification/harness/README.md",
+      "sha256": "d1a7046b5166b61d845b50a5c0fab1d790b445777fbb23b10ea03e8c4b66b198",
+      "bytes": 1592
     },
     {
       "file": "07_verification/harness/index.html",
@@ -85,8 +95,8 @@
     },
     {
       "file": "08_approvals.md",
-      "sha256": "83a2e04cf5dd8eb52a3ac6fbfc8e13fcd8ddaa15c80ebf474fa456a0d5bc101f",
-      "bytes": 2984
+      "sha256": "a0be52a12dc808aec520a7cad20d96798ad5674771b7bba642738274d350e4f8",
+      "bytes": 3295
     },
     {
       "file": "09_operations/dashboard_snapshot.md",
