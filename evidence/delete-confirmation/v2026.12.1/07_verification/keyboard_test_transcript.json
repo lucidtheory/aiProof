@@ -1,0 +1,221 @@
+{
+  "harness": "vite + real Chromium (playwright-core, headless)",
+  "url": "http://localhost:5199/",
+  "date": "2026-12-22T08:06:05.845Z",
+  "observations": [
+    {
+      "ts": "2026-12-22T08:06:01.043Z",
+      "step": "1. Tab from page load",
+      "detail": {
+        "focus": {
+          "tag": "BUTTON",
+          "id": "trigger",
+          "text": "Delete collection",
+          "role": null
+        }
+      }
+    },
+    {
+      "ts": "2026-12-22T08:06:01.352Z",
+      "step": "2. Enter on trigger",
+      "detail": {
+        "dialogOpen": true,
+        "focus": {
+          "tag": "BUTTON",
+          "id": null,
+          "text": "Cancel",
+          "role": null
+        }
+      }
+    },
+    {
+      "ts": "2026-12-22T08:06:01.476Z",
+      "step": "3.1. Tab inside open dialog",
+      "detail": {
+        "focus": {
+          "tag": "BUTTON",
+          "id": null,
+          "text": "Delete collection",
+          "role": null
+        }
+      }
+    },
+    {
+      "ts": "2026-12-22T08:06:01.601Z",
+      "step": "3.2. Tab inside open dialog",
+      "detail": {
+        "focus": {
+          "tag": "BUTTON",
+          "id": null,
+          "text": "Cancel",
+          "role": null
+        }
+      }
+    },
+    {
+      "ts": "2026-12-22T08:06:01.727Z",
+      "step": "3.3. Tab inside open dialog",
+      "detail": {
+        "focus": {
+          "tag": "BUTTON",
+          "id": null,
+          "text": "Delete collection",
+          "role": null
+        }
+      }
+    },
+    {
+      "ts": "2026-12-22T08:06:01.851Z",
+      "step": "3.4. Tab inside open dialog",
+      "detail": {
+        "focus": {
+          "tag": "BUTTON",
+          "id": null,
+          "text": "Cancel",
+          "role": null
+        }
+      }
+    },
+    {
+      "ts": "2026-12-22T08:06:02.158Z",
+      "step": "4. Escape in idle state",
+      "detail": {
+        "dialogOpen": false,
+        "focus": {
+          "tag": "BUTTON",
+          "id": "trigger",
+          "text": "Delete collection",
+          "role": null
+        }
+      }
+    },
+    {
+      "ts": "2026-12-22T08:06:02.465Z",
+      "step": "5. Reopened dialog",
+      "detail": {
+        "dialogOpen": true,
+        "focus": {
+          "tag": "BUTTON",
+          "id": null,
+          "text": "Cancel",
+          "role": null
+        }
+      }
+    },
+    {
+      "ts": "2026-12-22T08:06:02.588Z",
+      "step": "5b. Tab to Delete",
+      "detail": {
+        "focus": {
+          "tag": "BUTTON",
+          "id": null,
+          "text": "Delete collection",
+          "role": null
+        }
+      }
+    },
+    {
+      "ts": "2026-12-22T08:06:02.843Z",
+      "step": "6. Enter on Delete (busy begins)",
+      "detail": {
+        "focus": {
+          "tag": "BUTTON",
+          "id": null,
+          "text": "Delete collection",
+          "role": null
+        },
+        "log": "2026-12-22T08:06:01.045Z trigger clicked\n2026-12-22T08:06:01.852Z cancelled\n2026-12-22T08:06:02.159Z trigger clicked"
+      }
+    },
+    {
+      "ts": "2026-12-22T08:06:03.097Z",
+      "step": "7. Escape during busy (must stay open)",
+      "detail": {
+        "dialogOpen": true
+      }
+    },
+    {
+      "ts": "2026-12-22T08:06:03.223Z",
+      "step": "8.1. Tab during busy",
+      "detail": {
+        "focus": {
+          "tag": "BUTTON",
+          "id": null,
+          "text": "Cancel",
+          "role": null
+        },
+        "dialogOpen": true
+      }
+    },
+    {
+      "ts": "2026-12-22T08:06:03.349Z",
+      "step": "8.2. Tab during busy",
+      "detail": {
+        "focus": {
+          "tag": "BUTTON",
+          "id": null,
+          "text": "Delete collection",
+          "role": null
+        },
+        "dialogOpen": true
+      }
+    },
+    {
+      "ts": "2026-12-22T08:06:03.476Z",
+      "step": "8.3. Tab during busy",
+      "detail": {
+        "focus": {
+          "tag": "BUTTON",
+          "id": null,
+          "text": "Cancel",
+          "role": null
+        },
+        "dialogOpen": true
+      }
+    },
+    {
+      "ts": "2026-12-22T08:06:05.282Z",
+      "step": "9. After confirm resolves",
+      "detail": {
+        "dialogOpen": false,
+        "focus": {
+          "tag": "BUTTON",
+          "id": "trigger",
+          "text": "Delete collection",
+          "role": null
+        },
+        "log": "2026-12-22T08:06:01.045Z trigger clicked\n2026-12-22T08:06:01.852Z cancelled\n2026-12-22T08:06:02.159Z trigger clicked\n2026-12-22T08:06:04.091Z confirm resolved\n2026-12-22T08:06:04.092Z deleted"
+      }
+    },
+    {
+      "ts": "2026-12-22T08:06:05.283Z",
+      "step": "10. semantics snapshot",
+      "detail": {
+        "note": "dialog closed at this point; reopening not needed — checked in step 11"
+      }
+    },
+    {
+      "ts": "2026-12-22T08:06:05.641Z",
+      "step": "11. a11y structure of open dialog",
+      "detail": {
+        "ariaModal": "true",
+        "labelledby": ":r0:",
+        "describedby": ":r1:",
+        "labelText": "Delete “Resurrection Morning”?",
+        "descText": "This will permanently delete this collection and remove its photo assignments. T",
+        "buttons": [
+          {
+            "text": "Cancel",
+            "ariaDisabled": "false",
+            "disabled": false
+          },
+          {
+            "text": "Delete collection",
+            "ariaDisabled": "false",
+            "disabled": false
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Accessibility verification — ConfirmDialog</title>
+<style>body{font-family:system-ui;max-width:60em;margin:2em auto;padding:0 1em;line-height:1.5}
+table{border-collapse:collapse;width:100%}td,th{border:1px solid #999;padding:.4em .6em;text-align:left}
+code{background:#f0f0f0;padding:.1em .3em}</style></head>
+<body>
+<h1>Accessibility verification — Delete Collection Confirmation dialog</h1>
+<p><strong>Date:</strong> 2026-12-21 (automated scan), 2026-12-22 (manual keyboard pass)<br>
+<strong>Artefact type:</strong> automated axe scan results plus manual keyboard verification note.<br>
+<strong>Target:</strong> WCAG 2.2 AA.</p>
+
+<h2>1. Automated scan (axe-core, jsdom, per dialog state)</h2>
+<table>
+<tr><th>Dialog state</th><th>Violations</th><th>Rules passed</th><th>Incomplete</th></tr>
+<tr>
+      <td>idle</td>
+      <td>0</td>
+      <td>18</td>
+      <td>color-contrast</td>
+    </tr>
+<tr>
+      <td>confirming</td>
+      <td>0</td>
+      <td>18</td>
+      <td>color-contrast</td>
+    </tr>
+<tr>
+      <td>error</td>
+      <td>0</td>
+      <td>18</td>
+      <td>color-contrast</td>
+    </tr>
+</table>
+<p>Full machine-readable output: <code>axe_scan.json</code> in this directory. Rules
+evaluated include <code>aria-dialog-name</code>, <code>button-name</code>,
+<code>nested-interactive</code>, <code>aria-valid-attr</code> and 14 others per state.</p>
+<p><strong>Environment limitation, stated honestly:</strong> axe cannot evaluate
+<code>color-contrast</code> in jsdom (no layout engine), so that rule reports
+<code>incomplete</code>, not pass. Contrast was instead verified by inspection
+against the design-token palette — the token values are the single source of truth
+for colour, and no hex literals exist in the component. A browser-based scan covering
+color-contrast is open item OI-04's sibling task, recorded in 10_open_items.md.</p>
+
+<h2>2. Manual keyboard verification (real browser)</h2>
+<p>Performed 2026-12-22 by driving the live component in real Chromium
+(playwright-controlled, headless) using keyboard input only. The harness
+(<code>harness/</code> in this directory: vite dev server mounting the real component
+with an instrumented delete operation) is preserved so the pass can be re-run.
+Full transcript: <code>keyboard_test_transcript.json</code>.</p>
+<table>
+<tr><th>#</th><th>Action</th><th>Expected</th><th>Observed</th><th>Result</th></tr>
+<tr><td>1</td><td>Tab from page load</td><td>Focus reaches trigger</td><td>Focus on "Delete collection" trigger</td><td>PASS</td></tr>
+<tr><td>2</td><td>Enter on trigger</td><td>Dialog opens; focus on least-destructive control</td><td>Dialog open; focus on <strong>Cancel</strong></td><td>PASS</td></tr>
+<tr><td>3</td><td>Tab ×4 inside dialog</td><td>Focus cycles Cancel↔Delete, never leaves dialog</td><td>Alternated Cancel/Delete 4/4 times, never escaped</td><td>PASS</td></tr>
+<tr><td>4</td><td>Escape while idle</td><td>Dialog closes; focus returns to trigger</td><td>Closed; focus on trigger</td><td>PASS</td></tr>
+<tr><td>5</td><td>Reopen, Tab to Delete, Enter</td><td>Busy state begins</td><td>Busy state; confirm in flight</td><td>PASS</td></tr>
+<tr><td>6</td><td><strong>Escape during busy</strong></td><td><strong>Nothing happens — dismissal impossible</strong></td><td>Dialog stayed open</td><td>PASS</td></tr>
+<tr><td>7</td><td><strong>Tab ×3 during busy</strong></td><td><strong>Focus stays inside dialog</strong></td><td>Focus cycled inside dialog 3/3, dialog open throughout</td><td>PASS</td></tr>
+<tr><td>8</td><td>Wait for resolution</td><td>Dialog closes; focus returns to trigger</td><td>Closed; focus on trigger; events logged in order</td><td>PASS</td></tr>
+<tr><td>9</td><td>Structure inspection</td><td>aria-modal, labelledby/describedby wired to real text</td><td>aria-modal=true; label "Delete “Resurrection Morning”?"; description names permanence</td><td>PASS</td></tr>
+</table>
+<p><strong>Tester note:</strong> rows 6-7 are the regression scenario that the
+self-review process originally caught as a defect (focus escape during busy). The
+live pass confirms the approved fix (Modal selector change plus aria-disabled) works
+in a real browser engine, not only in jsdom — jsdom does not fully implement native
+focus semantics for disabled elements, so this browser pass adds evidence the unit
+tests cannot. Keyboard-interaction tests in the automated suite cover the same
+behaviours; this pass exists because the chapter standard requires at least one
+human-or-browser pass independent of the test framework.</p>
+
+<h2>3. Screen reader note</h2>
+<p>No live screen reader pass with VoiceOver/NVDA has been performed — declared
+openly as limitation OI-01. Compensating evidence in the interim: expected
+announcement strings for all three states were specified in advance and verified
+against the rendered accessibility tree: idle — dialog name "Delete
+'Resurrection Morning'?" plus permanence description announced on open (via
+<code>aria-labelledby</code>/<code>aria-describedby</code>); confirming —
+"Deleting collection…" via <code>role="status"</code> live region; error —
+failure text via <code>role="alert"</code>. The wiring producing each announcement
+is machine-verified (AC1/AC5/AC7 tests plus structure inspection above), but a real
+screen reader pass remains required before production release.</p>
+</body></html>
